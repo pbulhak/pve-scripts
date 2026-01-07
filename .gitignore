@@ -1,0 +1,15 @@
+# Ignore editor files
+.idea/
+.vscode/
+*.swp
+*.bak
+*~
+
+# Ignore logs and temporary files
+*.log
+tmp/
+temp/
+
+# Ignore sensitive files (if any in the future)
+.env
+.env
